@@ -1,0 +1,114 @@
+{
+    "name": "ZackD_Video_Pipeline",
+    "nodes": [
+        {
+            "parameters": {},
+            "id": "e9e8f6e9-e8e9-4e8e-9e8e-9e8e9e8e9e8e",
+            "name": "On Click",
+            "type": "n8n-nodes-base.manualTrigger",
+            "typeVersion": 1,
+            "position": [
+                250,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "command": "python C:/22481A05K9/video_pipeline/scripts/brain.py"
+            },
+            "id": "a1a1a1a1-a1a1-a1a1-a1a1-a1a1a1a1a1a1",
+            "name": "Brain (Script Gen)",
+            "type": "n8n-nodes-base.executeCommand",
+            "typeVersion": 1,
+            "position": [
+                450,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "command": "python C:/22481A05K9/video_pipeline/scripts/audio.py {{$node[\"Brain (Script Gen)\"].json[\"stdout\"]}}"
+            },
+            "id": "b2b2b2b2-b2b2-b2b2-b2b2-b2b2b2b2b2b2",
+            "name": "Audio (TTS)",
+            "type": "n8n-nodes-base.executeCommand",
+            "typeVersion": 1,
+            "position": [
+                650,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "command": "python C:/22481A05K9/video_pipeline/scripts/visuals.py {{$node[\"Brain (Script Gen)\"].json[\"stdout\"]}}"
+            },
+            "id": "c3c3c3c3-c3c3-c3c3-c3c3-c3c3c3c3c3c3",
+            "name": "Visuals (Images)",
+            "type": "n8n-nodes-base.executeCommand",
+            "typeVersion": 1,
+            "position": [
+                850,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "command": "python C:/22481A05K9/video_pipeline/scripts/assemble.py {{$node[\"Brain (Script Gen)\"].json[\"stdout\"]}}"
+            },
+            "id": "d4d4d4d4-d4d4-d4d4-d4d4-d4d4d4d4d4d4",
+            "name": "Assembly (MoviePy)",
+            "type": "n8n-nodes-base.executeCommand",
+            "typeVersion": 1,
+            "position": [
+                1050,
+                300
+            ]
+        }
+    ],
+    "connections": {
+        "On Click": {
+            "main": [
+                [
+                    {
+                        "node": "Brain (Script Gen)",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "Brain (Script Gen)": {
+            "main": [
+                [
+                    {
+                        "node": "Audio (TTS)",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "Audio (TTS)": {
+            "main": [
+                [
+                    {
+                        "node": "Visuals (Images)",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "Visuals (Images)": {
+            "main": [
+                [
+                    {
+                        "node": "Assembly (MoviePy)",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        }
+    }
+}
