@@ -1,21 +1,67 @@
-# 🎥 Automated 3D Video Pipeline (Zack D. Films Style)
+# <div align="center">📽️ GitDocify: Premium Automated Video Factory</div>
 
-A 100% programmatic, end-to-end video creation pipeline. From autonomous idea shortlisting to final high-impact assembly.
+<div align="center">
+  <img src="https://img.shields.io/badge/Mode-Premium%20Automation-brightgreen?style=for-the-badge&logo=github" alt="Automation Mode">
+  <img src="https://img.shields.io/badge/Style-Zack%20D.%20Films-blue?style=for-the-badge" alt="Style">
+  <img src="https://img.shields.io/badge/Human--In--The--Loop-Zero%20(0%25)-red?style=for-the-badge" alt="Automation Level">
+</div>
 
-## 🌟 Features
-- **Zero Manual Intervention**: Idea -> Research -> Script -> Audio -> Visuals -> SFX -> Final Video.
-- **Zack D. Films Aesthetic**: Anatomical 3D style, clinical pacing, and word-sync captions.
-- **Dynamic Sound Design**: Automated whooshes and impacts for visceral engagement.
-- **Smart Fallbacks**: Robust handling for AI generation rate-limits.
+---
 
-## 🚀 Quick Start
-1.  **Clone**: `git clone https://github.com/HemachandRavulapalli/Video-Pipeline.git`
-2.  **Add Key**: Create a `.env` file with `GEMINI_API_KEY=your_key`.
-3.  **Run**: `python scripts/pipeline.py`
+### <div align="center">The world's first 100% programmatic pipeline for generating high-impact, Zack D. Films style 3D medical shorts.</div>
 
-## 📁 Architecture
-- `scripts/brain.py`: Autonomous topic research and scripting.
-- `scripts/audio.py`: TTS + word-level timing interpolation.
-- `scripts/visuals.py`: 3D anatomical render generation.
-- `scripts/assemble.py`: High-performance video compositor with SFX.
-- `scripts/pipeline.py`: Master orchestrator.
+---
+
+## 💎 Premium Features
+
+- **⚡ Zero-Touch Intelligence**: Fully autonomous idea shortlisting and script generation. No human required.
+- **🧠 Anatomical Precision**: AI-driven 3D medical cross-sections with Octane/Blender quality.
+- **🎙️ Clinical Narration**: Professional +15% speed voiceovers with perfect word-level synchronization.
+- **🔊 Visceral Sound Design**: Automated whooshes and impacts for high-retention engagement.
+- **🎬 Smart Assembly**: Modern MoviePy 2.x engine with intelligent visual fallbacks for 100% reliability.
+
+---
+
+## 🛠️ The Tech Stack
+
+| Component | Technology | Role |
+| :--- | :--- | :--- |
+| **Orchestrator** | `pipeline.py` | Master End-to-End Automation |
+| **Brain** | `Gemini 2.0 / Pollinations` | Autonomous Trend Research & Scripting |
+| **Audio** | `Edge-TTS + Interpolation` | Fast Narration + Word Timing |
+| **Visuals** | `Pollinations 3D + I2V Fallback` | Premium Anatomical Visuals |
+| **Assembly** | `MoviePy + SFX Engine` | High-Impact Composition |
+
+---
+
+## 🚀 Deployment (Premium Setup)
+
+### 1. Requirements
+Ensure you have Python 3.10+ and a Gemini API Key.
+
+### 2. Installation
+```powershell
+git clone https://github.com/HemachandRavulapalli/Video-Pipeline.git
+cd Video-Pipeline
+pip install -r requirements.txt
+```
+
+### 3. Execution
+Simply trigger the master pipeline. The agent will shortlist a topic, generate the assets, and publish the final video to the `dist/` folder.
+```powershell
+python scripts/pipeline.py
+```
+
+---
+
+## 📁 Repository Structure
+- `scripts/brain.py` → **The Curator**: Finds ideas & writes scripts.
+- `scripts/visuals.py` → **The Artist**: Generates 3D renders.
+- `scripts/assemble.py` → **The Editor**: Compiles final video with SFX.
+- `dist/` → **The Store**: Final published productions.
+
+---
+
+<div align="center">
+  <sub>Built with ❤️ for 100% autonomous content creation.</sub>
+</div>
